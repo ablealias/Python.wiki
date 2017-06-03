@@ -1,4 +1,4 @@
-**_What is Python?_** __
+### What is Python?
 
 Python is a programming language, It was initially developed by _Guido Van Rossom_ in the late 1980's. Python is developed as Open Source project and is free to download and use as you wish. Python is a **_strongly typed language_** in the sense that every object in the language has a definite type, and there's generally no way to circumvent that type. 
 
